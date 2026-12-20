@@ -1,0 +1,14 @@
+{
+  "top_edges_overlap_with_mst_prior": 0.10714285714285714,
+  "random_expected_overlap": 0.06436781609195402,
+  "top_edges_same_sector_share": 0.14285714285714285,
+  "all_pairs_same_sector_share": 0.1103448275862069,
+  "top_edges_jaccard_between_seeds": 0.024466891133557798,
+  "most_influential_in_weight": [
+    "DIAL",
+    "NESM",
+    "SIME",
+    "RHBC",
+    "GENT"
+  ]
+}

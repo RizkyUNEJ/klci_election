@@ -1,0 +1,7 @@
+window_days,placebo_pool,n_placebo,n_events,event_mean_spearman,placebo_mean_spearman,p_two_sided
+22,all eligible dates,1671,11,0.1562,0.1285,0.6271
+22,without COVID crash 2020,1566,11,0.1562,0.1227,0.5321
+22,2021 onwards only,1093,11,0.1562,0.1371,0.7339
+60,all eligible dates,1015,10,0.4125,0.2402,0.0030
+60,without COVID crash 2020,992,10,0.4125,0.2371,0.0036
+60,2021 onwards only,671,10,0.4125,0.3082,0.0344

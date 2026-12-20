@@ -1,0 +1,13 @@
+{
+  "mode": "rolling",
+  "window": 60,
+  "step": 5,
+  "horizon": null,
+  "n_boot": 200,
+  "block": 5,
+  "max_missing": 0.1,
+  "no_pmfg": false,
+  "seed": 2023,
+  "start": "2018-01-01",
+  "name": null
+}

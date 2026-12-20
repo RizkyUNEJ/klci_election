@@ -1,0 +1,11 @@
+{
+  "mode": "event",
+  "days": 22,
+  "n_boot": 200,
+  "block": 5,
+  "max_missing": 0.1,
+  "no_pmfg": false,
+  "seed": 2023,
+  "start": null,
+  "name": null
+}

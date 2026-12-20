@@ -1,0 +1,225 @@
+model,split,phase,horizon,mae,rmse,n_stock_days,n_days
+naive,val,all,1,0.44897,0.57811,7162,239
+naive,val,all,5,0.49942,0.64104,7162,239
+naive,val,normal,1,0.44593,0.58179,4170,139
+naive,val,normal,5,0.49945,0.64045,4170,139
+naive,val,pre (<=22d before),1,0.44671,0.56620,1320,44
+naive,val,pre (<=22d before),5,0.50004,0.63897,1316,44
+naive,val,post (<=22d after),1,0.45836,0.57821,1672,56
+naive,val,post (<=22d after),5,0.49884,0.64412,1676,56
+naive,test,all,1,0.43634,0.56886,28962,966
+naive,test,all,5,0.50433,0.64953,28962,966
+naive,test,normal,1,0.43827,0.57214,23742,792
+naive,test,normal,5,0.50751,0.65375,23742,792
+naive,test,pre (<=22d before),1,0.42406,0.54913,2640,88
+naive,test,pre (<=22d before),5,0.48647,0.62567,2640,88
+naive,test,post (<=22d after),1,0.43112,0.55835,2580,86
+naive,test,post (<=22d after),5,0.49326,0.63437,2580,86
+HAR,val,all,1,0.35633,0.45981,7162,239
+HAR,val,all,5,0.37910,0.48778,7162,239
+HAR,val,normal,1,0.35506,0.46005,4170,139
+HAR,val,normal,5,0.37592,0.48023,4170,139
+HAR,val,pre (<=22d before),1,0.35723,0.45814,1320,44
+HAR,val,pre (<=22d before),5,0.38443,0.49815,1316,44
+HAR,val,post (<=22d after),1,0.35878,0.46053,1672,56
+HAR,val,post (<=22d after),5,0.38281,0.49807,1676,56
+HAR,test,all,1,0.35688,0.46371,28962,966
+HAR,test,all,5,0.38551,0.49922,28962,966
+HAR,test,normal,1,0.35888,0.46722,23742,792
+HAR,test,normal,5,0.38838,0.50296,23742,792
+HAR,test,pre (<=22d before),1,0.34598,0.44375,2640,88
+HAR,test,pre (<=22d before),5,0.37717,0.48735,2640,88
+HAR,test,post (<=22d after),1,0.34962,0.45110,2580,86
+HAR,test,post (<=22d after),5,0.36758,0.47613,2580,86
+MTGNN-learned#s0,val,all,1,0.35469,0.45931,7162,239
+MTGNN-learned#s0,val,all,5,0.37909,0.48722,7162,239
+MTGNN-learned#s0,val,normal,1,0.35479,0.46072,4170,139
+MTGNN-learned#s0,val,normal,5,0.37444,0.47838,4170,139
+MTGNN-learned#s0,val,pre (<=22d before),1,0.35249,0.45374,1320,44
+MTGNN-learned#s0,val,pre (<=22d before),5,0.38981,0.50310,1316,44
+MTGNN-learned#s0,val,post (<=22d after),1,0.35618,0.46013,1672,56
+MTGNN-learned#s0,val,post (<=22d after),5,0.38224,0.49628,1676,56
+MTGNN-learned#s0,test,all,1,0.35642,0.46282,28962,966
+MTGNN-learned#s0,test,all,5,0.38472,0.49800,28962,966
+MTGNN-learned#s0,test,normal,1,0.35844,0.46624,23742,792
+MTGNN-learned#s0,test,normal,5,0.38742,0.50147,23742,792
+MTGNN-learned#s0,test,pre (<=22d before),1,0.34923,0.44876,2640,88
+MTGNN-learned#s0,test,pre (<=22d before),5,0.37911,0.49071,2640,88
+MTGNN-learned#s0,test,post (<=22d after),1,0.34517,0.44513,2580,86
+MTGNN-learned#s0,test,post (<=22d after),5,0.36568,0.47283,2580,86
+MTGNN-learned#s1,val,all,1,0.35453,0.45853,7162,239
+MTGNN-learned#s1,val,all,5,0.37888,0.48649,7162,239
+MTGNN-learned#s1,val,normal,1,0.35353,0.45892,4170,139
+MTGNN-learned#s1,val,normal,5,0.37388,0.47725,4170,139
+MTGNN-learned#s1,val,pre (<=22d before),1,0.35790,0.45712,1320,44
+MTGNN-learned#s1,val,pre (<=22d before),5,0.39307,0.50680,1316,44
+MTGNN-learned#s1,val,post (<=22d after),1,0.35437,0.45870,1672,56
+MTGNN-learned#s1,val,post (<=22d after),5,0.38017,0.49293,1676,56
+MTGNN-learned#s1,test,all,1,0.35649,0.46340,28962,966
+MTGNN-learned#s1,test,all,5,0.38482,0.49783,28962,966
+MTGNN-learned#s1,test,normal,1,0.35828,0.46644,23742,792
+MTGNN-learned#s1,test,normal,5,0.38755,0.50142,23742,792
+MTGNN-learned#s1,test,pre (<=22d before),1,0.34972,0.45028,2640,88
+MTGNN-learned#s1,test,pre (<=22d before),5,0.37878,0.48927,2640,88
+MTGNN-learned#s1,test,post (<=22d after),1,0.34691,0.44828,2580,86
+MTGNN-learned#s1,test,post (<=22d after),5,0.36588,0.47279,2580,86
+MTGNN-learned#s2,val,all,1,0.35483,0.45883,7162,239
+MTGNN-learned#s2,val,all,5,0.38085,0.48889,7162,239
+MTGNN-learned#s2,val,normal,1,0.35410,0.46018,4170,139
+MTGNN-learned#s2,val,normal,5,0.37717,0.48086,4170,139
+MTGNN-learned#s2,val,pre (<=22d before),1,0.35431,0.45263,1320,44
+MTGNN-learned#s2,val,pre (<=22d before),5,0.38800,0.50181,1316,44
+MTGNN-learned#s2,val,post (<=22d after),1,0.35708,0.46033,1672,56
+MTGNN-learned#s2,val,post (<=22d after),5,0.38438,0.49831,1676,56
+MTGNN-learned#s2,test,all,1,0.35726,0.46352,28962,966
+MTGNN-learned#s2,test,all,5,0.38407,0.49694,28962,966
+MTGNN-learned#s2,test,normal,1,0.35955,0.46711,23742,792
+MTGNN-learned#s2,test,normal,5,0.38696,0.50044,23742,792
+MTGNN-learned#s2,test,pre (<=22d before),1,0.34838,0.44740,2640,88
+MTGNN-learned#s2,test,pre (<=22d before),5,0.37794,0.48928,2640,88
+MTGNN-learned#s2,test,post (<=22d after),1,0.34522,0.44626,2580,86
+MTGNN-learned#s2,test,post (<=22d after),5,0.36377,0.47178,2580,86
+MTGNN-learned,val,all,1,0.35335,0.45713,7162,239
+MTGNN-learned,val,all,5,0.37895,0.48672,7162,239
+MTGNN-learned,val,normal,1,0.35292,0.45831,4170,139
+MTGNN-learned,val,normal,5,0.37453,0.47801,4170,139
+MTGNN-learned,val,pre (<=22d before),1,0.35331,0.45227,1320,44
+MTGNN-learned,val,pre (<=22d before),5,0.38957,0.50303,1316,44
+MTGNN-learned,val,post (<=22d after),1,0.35446,0.45800,1672,56
+MTGNN-learned,val,post (<=22d after),5,0.38160,0.49508,1676,56
+MTGNN-learned,test,all,1,0.35528,0.46156,28962,966
+MTGNN-learned,test,all,5,0.38399,0.49697,28962,966
+MTGNN-learned,test,normal,1,0.35733,0.46494,23742,792
+MTGNN-learned,test,normal,5,0.38677,0.50050,23742,792
+MTGNN-learned,test,pre (<=22d before),1,0.34755,0.44691,2640,88
+MTGNN-learned,test,pre (<=22d before),5,0.37803,0.48913,2640,88
+MTGNN-learned,test,post (<=22d after),1,0.34428,0.44482,2580,86
+MTGNN-learned,test,post (<=22d after),5,0.36446,0.47177,2580,86
+MTGNN-mst#s0,val,all,1,0.35423,0.45847,7162,239
+MTGNN-mst#s0,val,all,5,0.37885,0.48642,7162,239
+MTGNN-mst#s0,val,normal,1,0.35368,0.45947,4170,139
+MTGNN-mst#s0,val,normal,5,0.37418,0.47763,4170,139
+MTGNN-mst#s0,val,pre (<=22d before),1,0.35510,0.45445,1320,44
+MTGNN-mst#s0,val,pre (<=22d before),5,0.38653,0.49841,1316,44
+MTGNN-mst#s0,val,post (<=22d after),1,0.35493,0.45912,1672,56
+MTGNN-mst#s0,val,post (<=22d after),5,0.38441,0.49842,1676,56
+MTGNN-mst#s0,test,all,1,0.35569,0.46224,28962,966
+MTGNN-mst#s0,test,all,5,0.38412,0.49739,28962,966
+MTGNN-mst#s0,test,normal,1,0.35763,0.46543,23742,792
+MTGNN-mst#s0,test,normal,5,0.38669,0.50076,23742,792
+MTGNN-mst#s0,test,pre (<=22d before),1,0.34681,0.44679,2640,88
+MTGNN-mst#s0,test,pre (<=22d before),5,0.37878,0.48932,2640,88
+MTGNN-mst#s0,test,post (<=22d after),1,0.34691,0.44804,2580,86
+MTGNN-mst#s0,test,post (<=22d after),5,0.36591,0.47398,2580,86
+MTGNN-mst#s1,val,all,1,0.35458,0.45901,7162,239
+MTGNN-mst#s1,val,all,5,0.37959,0.48730,7162,239
+MTGNN-mst#s1,val,normal,1,0.35349,0.45928,4170,139
+MTGNN-mst#s1,val,normal,5,0.37482,0.47818,4170,139
+MTGNN-mst#s1,val,pre (<=22d before),1,0.35865,0.45891,1320,44
+MTGNN-mst#s1,val,pre (<=22d before),5,0.39195,0.50489,1316,44
+MTGNN-mst#s1,val,post (<=22d after),1,0.35408,0.45844,1672,56
+MTGNN-mst#s1,val,post (<=22d after),5,0.38176,0.49565,1676,56
+MTGNN-mst#s1,test,all,1,0.35697,0.46370,28962,966
+MTGNN-mst#s1,test,all,5,0.38502,0.49821,28962,966
+MTGNN-mst#s1,test,normal,1,0.35864,0.46666,23742,792
+MTGNN-mst#s1,test,normal,5,0.38766,0.50187,23742,792
+MTGNN-mst#s1,test,pre (<=22d before),1,0.34957,0.44991,2640,88
+MTGNN-mst#s1,test,pre (<=22d before),5,0.37893,0.48877,2640,88
+MTGNN-mst#s1,test,post (<=22d after),1,0.34922,0.45013,2580,86
+MTGNN-mst#s1,test,post (<=22d after),5,0.36699,0.47331,2580,86
+MTGNN-mst#s2,val,all,1,0.35455,0.45828,7162,239
+MTGNN-mst#s2,val,all,5,0.37886,0.48616,7162,239
+MTGNN-mst#s2,val,normal,1,0.35369,0.45864,4170,139
+MTGNN-mst#s2,val,normal,5,0.37339,0.47656,4170,139
+MTGNN-mst#s2,val,pre (<=22d before),1,0.35294,0.45289,1320,44
+MTGNN-mst#s2,val,pre (<=22d before),5,0.38659,0.49752,1316,44
+MTGNN-mst#s2,val,post (<=22d after),1,0.35796,0.46160,1672,56
+MTGNN-mst#s2,val,post (<=22d after),5,0.38642,0.50058,1676,56
+MTGNN-mst#s2,test,all,1,0.35714,0.46378,28962,966
+MTGNN-mst#s2,test,all,5,0.38466,0.49743,28962,966
+MTGNN-mst#s2,test,normal,1,0.35927,0.46731,23742,792
+MTGNN-mst#s2,test,normal,5,0.38730,0.50077,23742,792
+MTGNN-mst#s2,test,pre (<=22d before),1,0.34881,0.44785,2640,88
+MTGNN-mst#s2,test,pre (<=22d before),5,0.37845,0.48809,2640,88
+MTGNN-mst#s2,test,post (<=22d after),1,0.34602,0.44689,2580,86
+MTGNN-mst#s2,test,post (<=22d after),5,0.36664,0.47559,2580,86
+MTGNN-mst,val,all,1,0.35255,0.45644,7162,239
+MTGNN-mst,val,all,5,0.37799,0.48539,7162,239
+MTGNN-mst,val,normal,1,0.35172,0.45707,4170,139
+MTGNN-mst,val,normal,5,0.37302,0.47629,4170,139
+MTGNN-mst,val,pre (<=22d before),1,0.35371,0.45319,1320,44
+MTGNN-mst,val,pre (<=22d before),5,0.38704,0.49880,1316,44
+MTGNN-mst,val,post (<=22d after),1,0.35371,0.45745,1672,56
+MTGNN-mst,val,post (<=22d after),5,0.38323,0.49702,1676,56
+MTGNN-mst,test,all,1,0.35494,0.46135,28962,966
+MTGNN-mst,test,all,5,0.38376,0.49670,28962,966
+MTGNN-mst,test,normal,1,0.35685,0.46461,23742,792
+MTGNN-mst,test,normal,5,0.38637,0.50017,23742,792
+MTGNN-mst,test,pre (<=22d before),1,0.34683,0.44618,2640,88
+MTGNN-mst,test,pre (<=22d before),5,0.37790,0.48773,2640,88
+MTGNN-mst,test,post (<=22d after),1,0.34566,0.44623,2580,86
+MTGNN-mst,test,post (<=22d after),5,0.36566,0.47319,2580,86
+MTGNN-nograph#s0,val,all,1,0.35473,0.45870,7162,239
+MTGNN-nograph#s0,val,all,5,0.37775,0.48518,7162,239
+MTGNN-nograph#s0,val,normal,1,0.35322,0.45927,4170,139
+MTGNN-nograph#s0,val,normal,5,0.37326,0.47626,4170,139
+MTGNN-nograph#s0,val,pre (<=22d before),1,0.35568,0.45586,1320,44
+MTGNN-nograph#s0,val,pre (<=22d before),5,0.38836,0.50130,1316,44
+MTGNN-nograph#s0,val,post (<=22d after),1,0.35776,0.45952,1672,56
+MTGNN-nograph#s0,val,post (<=22d after),5,0.38061,0.49420,1676,56
+MTGNN-nograph#s0,test,all,1,0.35602,0.46248,28962,966
+MTGNN-nograph#s0,test,all,5,0.38621,0.49950,28962,966
+MTGNN-nograph#s0,test,normal,1,0.35810,0.46591,23742,792
+MTGNN-nograph#s0,test,normal,5,0.38914,0.50332,23742,792
+MTGNN-nograph#s0,test,pre (<=22d before),1,0.34622,0.44518,2640,88
+MTGNN-nograph#s0,test,pre (<=22d before),5,0.37944,0.48962,2640,88
+MTGNN-nograph#s0,test,post (<=22d after),1,0.34687,0.44802,2580,86
+MTGNN-nograph#s0,test,post (<=22d after),5,0.36616,0.47348,2580,86
+MTGNN-nograph#s1,val,all,1,0.35616,0.46042,7162,239
+MTGNN-nograph#s1,val,all,5,0.37987,0.48773,7162,239
+MTGNN-nograph#s1,val,normal,1,0.35416,0.45876,4170,139
+MTGNN-nograph#s1,val,normal,5,0.37525,0.47911,4170,139
+MTGNN-nograph#s1,val,pre (<=22d before),1,0.35922,0.46422,1320,44
+MTGNN-nograph#s1,val,pre (<=22d before),5,0.39624,0.50942,1316,44
+MTGNN-nograph#s1,val,post (<=22d after),1,0.35873,0.46155,1672,56
+MTGNN-nograph#s1,val,post (<=22d after),5,0.37851,0.49158,1676,56
+MTGNN-nograph#s1,test,all,1,0.35711,0.46340,28962,966
+MTGNN-nograph#s1,test,all,5,0.38607,0.49942,28962,966
+MTGNN-nograph#s1,test,normal,1,0.35936,0.46689,23742,792
+MTGNN-nograph#s1,test,normal,5,0.38874,0.50318,23742,792
+MTGNN-nograph#s1,test,pre (<=22d before),1,0.34597,0.44551,2640,88
+MTGNN-nograph#s1,test,pre (<=22d before),5,0.37943,0.48914,2640,88
+MTGNN-nograph#s1,test,post (<=22d after),1,0.34774,0.44892,2580,86
+MTGNN-nograph#s1,test,post (<=22d after),5,0.36830,0.47456,2580,86
+MTGNN-nograph#s2,val,all,1,0.35358,0.45670,7162,239
+MTGNN-nograph#s2,val,all,5,0.37898,0.48679,7162,239
+MTGNN-nograph#s2,val,normal,1,0.35309,0.45841,4170,139
+MTGNN-nograph#s2,val,normal,5,0.37302,0.47648,4170,139
+MTGNN-nograph#s2,val,pre (<=22d before),1,0.35426,0.45117,1320,44
+MTGNN-nograph#s2,val,pre (<=22d before),5,0.39214,0.50515,1316,44
+MTGNN-nograph#s2,val,post (<=22d after),1,0.35426,0.45677,1672,56
+MTGNN-nograph#s2,val,post (<=22d after),5,0.38347,0.49738,1676,56
+MTGNN-nograph#s2,test,all,1,0.35608,0.46265,28962,966
+MTGNN-nograph#s2,test,all,5,0.38432,0.49743,28962,966
+MTGNN-nograph#s2,test,normal,1,0.35809,0.46606,23742,792
+MTGNN-nograph#s2,test,normal,5,0.38690,0.50090,23742,792
+MTGNN-nograph#s2,test,pre (<=22d before),1,0.34744,0.44696,2640,88
+MTGNN-nograph#s2,test,pre (<=22d before),5,0.37770,0.48840,2640,88
+MTGNN-nograph#s2,test,post (<=22d after),1,0.34648,0.44670,2580,86
+MTGNN-nograph#s2,test,post (<=22d after),5,0.36744,0.47402,2580,86
+MTGNN-nograph,val,all,1,0.35316,0.45663,7162,239
+MTGNN-nograph,val,all,5,0.37791,0.48544,7162,239
+MTGNN-nograph,val,normal,1,0.35192,0.45692,4170,139
+MTGNN-nograph,val,normal,5,0.37284,0.47613,4170,139
+MTGNN-nograph,val,pre (<=22d before),1,0.35429,0.45482,1320,44
+MTGNN-nograph,val,pre (<=22d before),5,0.39126,0.50418,1316,44
+MTGNN-nograph,val,post (<=22d after),1,0.35536,0.45735,1672,56
+MTGNN-nograph,val,post (<=22d after),5,0.38004,0.49333,1676,56
+MTGNN-nograph,test,all,1,0.35490,0.46111,28962,966
+MTGNN-nograph,test,all,5,0.38472,0.49783,28962,966
+MTGNN-nograph,test,normal,1,0.35702,0.46455,23742,792
+MTGNN-nograph,test,normal,5,0.38744,0.50151,23742,792
+MTGNN-nograph,test,pre (<=22d before),1,0.34515,0.44422,2640,88
+MTGNN-nograph,test,pre (<=22d before),5,0.37810,0.48816,2640,88
+MTGNN-nograph,test,post (<=22d after),1,0.34538,0.44607,2580,86
+MTGNN-nograph,test,post (<=22d after),5,0.36649,0.47304,2580,86

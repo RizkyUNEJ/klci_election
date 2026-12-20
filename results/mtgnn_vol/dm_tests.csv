@@ -1,0 +1,16 @@
+a,b,phase,dm_stat,p_value,n_days
+MTGNN-learned,HAR,all,-2.9148,0.0036,966
+MTGNN-learned,HAR,pre (<=22d before),1.3600,0.1738,88
+MTGNN-learned,HAR,post (<=22d after),-3.2940,0.0010,86
+MTGNN-learned,MTGNN-nograph,all,1.4506,0.1469,966
+MTGNN-learned,MTGNN-nograph,pre (<=22d before),3.6835,0.0002,88
+MTGNN-learned,MTGNN-nograph,post (<=22d after),-1.2630,0.2066,86
+MTGNN-learned,MTGNN-mst,all,0.6166,0.5375,966
+MTGNN-learned,MTGNN-mst,pre (<=22d before),0.8221,0.4110,88
+MTGNN-learned,MTGNN-mst,post (<=22d after),-1.6528,0.0984,86
+MTGNN-mst,MTGNN-nograph,all,0.7402,0.4592,966
+MTGNN-mst,MTGNN-nograph,pre (<=22d before),2.4614,0.0138,88
+MTGNN-mst,MTGNN-nograph,post (<=22d after),0.1958,0.8448,86
+HAR,naive,all,-39.2278,0.0000,966
+HAR,naive,pre (<=22d before),-15.2055,0.0000,88
+HAR,naive,post (<=22d after),-16.0978,0.0000,86
