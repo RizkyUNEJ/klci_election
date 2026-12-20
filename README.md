@@ -33,14 +33,31 @@ python -m venv .venv
 ```
 
 Then run stages 1 to 7 in order, replacing `klci_election\scripts\` in the commands below with
-`scripts\`. Stage 1 downloads the prices from Yahoo Finance, so results can differ slightly if
-Yahoo revises its history.
+`scripts\`.
 
-The repository does not include the price data (`data/`), the tensors (`tensors/`), the daily
-and rolling graph caches, or the MTGNN predictions: all of them are rebuilt by the scripts. It
-includes the configuration, code, the replication (`graphs/paper_2023/`), the event-window
-graphs (`graphs/event_d22/`) and the results tables (`results/`). The manuscript (`paper/`) is kept
-out of the repository.
+### What the repository contains
+
+Everything needed to check the paper's numbers without rerunning the whole pipeline:
+
+- the code (`scripts/`, `models/`) and configuration (`config/`);
+- the processed daily data (`data/processed/`) used for every result;
+- all graphs (`graphs/`), including the daily-window caches used by the permutation test;
+- the model inputs (`tensors/`);
+- the results tables and MTGNN predictions (`results/`).
+
+Not included: the raw Yahoo download (`data/raw/yahoo_long.csv`, rebuilt by stage 1) and the
+manuscript.
+
+You can start from any stage: the files each stage reads are already in the repository. Running
+stage 1 again downloads fresh prices and overwrites `data/processed/`. Results can then differ
+slightly if Yahoo has revised its history since 17 December 2026.
+
+### Data source
+
+The prices, adjusted prices and volumes in `data/processed/` (and the KLCI index in
+`klci_index.csv`) come from Yahoo Finance via the `yfinance` package. They are shared only so
+that the results can be reproduced. They remain subject to Yahoo's terms of use and are not
+licensed for any other use. `log_returns.csv` and `parkinson_vol.csv` are calculated from them.
 
 ## Run (from the project root, PowerShell)
 
@@ -144,13 +161,13 @@ dates) and `node_tests.csv` are beside it.
 |---|---|
 | `config/tickers.csv` | the 30 stocks: paper code, name, Yahoo ticker, industry, sector |
 | `config/events.csv` | election and political-crisis dates; `verified` = no means check the date before publishing |
-| `data/raw/yahoo_long.csv` | everything Yahoo returned |
+| `data/raw/yahoo_long.csv` | everything Yahoo returned (not in the repository; rebuilt by stage 1) |
 | `data/processed/` | close, adj_close, log_returns, parkinson_vol, volume (dates x stocks), KLCI index, coverage |
 | `graphs/paper_2023/` | replication of the paper: `report.md`, MST edges with bootstrap frequency, degrees |
 | `graphs/event_d22/` | pre and post windows of 22 trading days around every event |
 | `graphs/rolling_w60_s5/` | 60-day windows moved 5 days at a time, labelled pre / spanning / post / normal |
+| `graphs/daily_d22/`, `graphs/daily_d60/` | `windows.npz`: pre/post window graphs for every start day, used by the permutation test |
 | `tensors/panel.npz` | daily panel for MTGNN / Graph WaveNet with train/val/test split and prior graphs |
-| `paper/` | manuscript draft (Elsevier CAS LaTeX): methods and results written; build and to-do list in `paper/NOTES.md` |
 | `tensors/snapshots_rolling_w60_s5.pt` | EvolveGCN snapshots with node features and next-window targets |
 
 Each `graphs/<name>/` folder holds `windows.csv` (dates, label, window metrics), `edges.csv`
